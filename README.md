@@ -49,3 +49,7 @@ See `OneSecApp/README.md` for details.
 **Web:** `cd web && npm install && npm run dev`
 
 **iOS:** Open `OneSecApp/OneSecApp.xcodeproj` in Xcode and build
+ 
+## 🎥 Demo
+
+[![Demo](https://img.youtube.com/vi/LwJbHe3kiJ0/2.jpg)](https://www.youtube.com/shorts/LwJbHe3kiJ0))
